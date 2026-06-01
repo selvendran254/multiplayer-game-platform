@@ -1,0 +1,10 @@
+{
+  "name": "multiplayer-game-platform",
+  "private": true,
+  "scripts": {
+    "network": "bash scripts/network-setup.sh",
+    "infra:up": "docker start mpg-mongo newproject-redis-1 2>/dev/null || docker compose up -d mongo redis",
+    "dev:server": "cd server && npm run dev",
+    "dev:client": "cd client && npm run dev"
+  }
+}

@@ -1,0 +1,46 @@
+export const translations = {
+  en: {
+    home: 'Home', lobby: 'Lobby', login: 'Login', logout: 'Logout', register: 'Register',
+    leaderboard: 'Leaderboard', friends: 'Friends', profile: 'Profile', settings: 'Settings',
+    history: 'Game History', tournament: 'Tournament', admin: 'Admin',
+    explore: 'Explore', shop: 'Coin Shop',
+    settings: 'Settings',
+    createRoom: 'Create Room', joinRoom: 'Join Room', ready: 'Ready', start: 'Start Game',
+    rematch: 'Rematch', forfeit: 'Forfeit', invite: 'Invite', chat: 'Chat', send: 'Send',
+    gameOver: 'Game Over', winner: 'Winner', playTogether: 'Play Together, Anywhere',
+    getStarted: 'Get Started', darkMode: 'Dark Mode', lightMode: 'Light Mode',
+    sounds: 'Sound Effects', notifications: 'Notifications', language: 'Language',
+    dailyChallenge: 'Daily Challenge', achievements: 'Achievements', coins: 'Coins',
+    elo: 'ELO Rating', season: 'Season Leaderboard', spectate: 'Spectate',
+    vsAI: 'Play vs AI', privateRoom: 'Private Room', password: 'Password',
+    voiceChat: 'Voice Chat', report: 'Report Player', replay: 'Watch Replay',
+    forgotPassword: 'Forgot Password?', resetPassword: 'Reset Password',
+    emailVerify: 'Verify Email', searchFriends: 'Search friends...',
+    addFriend: 'Add Friend', online: 'Online', offline: 'Offline',
+    yourTurn: 'Your turn!', waiting: 'Waiting...', copyCode: 'Copy Code',
+  },
+  ta: {
+    home: 'முகப்பு', lobby: 'லாபி', login: 'உள்நுழை', logout: 'வெளியேறு', register: 'பதிவு',
+    leaderboard: 'தரவரிசை', friends: 'நண்பர்கள்', profile: 'சுயவிவரம்', settings: 'அமைப்புகள்',
+    history: 'விளையாட்டு வரலாறு', tournament: 'போட்டி', admin: 'நிர்வாகம்',
+    explore: 'ஆராய்', shop: 'கடை',
+    settings: 'அமைப்புகள்',
+    createRoom: 'அறை உருவாக்கு', joinRoom: 'சேர்', ready: 'தயார்', start: 'விளையாட்டு தொடங்கு',
+    rematch: 'மீண்டும் விளையாடு', forfeit: 'விலகு', invite: 'அழை', chat: 'அரட்டை', send: 'அனுப்பு',
+    gameOver: 'விளையாட்டு முடிந்தது', winner: 'வெற்றியாளர்', playTogether: 'ஒன்றாக விளையாடுங்கள்',
+    getStarted: 'தொடங்குங்கள்', darkMode: 'இருள் பயன்முறை', lightMode: 'வெளிச்ச பயன்முறை',
+    sounds: 'ஒலி விளைவுகள்', notifications: 'அறிவிப்புகள்', language: 'மொழி',
+    dailyChallenge: 'தினசரி சவால்', achievements: 'சாதனைகள்', coins: 'நாணயங்கள்',
+    elo: 'ELO மதிப்பெண்', season: 'சீசன் தரவரிசை', spectate: 'பார்வையிடு',
+    vsAI: 'AI உடன் விளையாடு', privateRoom: 'தனியார் அறை', password: 'கடவுச்சொல்',
+    voiceChat: 'குரல் அரட்டை', report: 'புகார்', replay: 'மீண்டும் பார்',
+    forgotPassword: 'கடவுச்சொல் மறந்துவிட்டதா?', resetPassword: 'கடவுச்சொல் மாற்று',
+    emailVerify: 'மின்னஞ்சல் சரிபார்', searchFriends: 'நண்பர்கள் தேடு...',
+    addFriend: 'நண்பர் சேர்', online: 'ஆன்லைன்', offline: 'ஆஃப்லைன்',
+    yourTurn: 'உங்கள் turn!', waiting: 'காத்திருக்கிறது...', copyCode: 'குறியீடு நகல்',
+  },
+};
+
+export function t(key, lang = 'en') {
+  return translations[lang]?.[key] || translations.en[key] || key;
+}

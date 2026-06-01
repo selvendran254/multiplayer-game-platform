@@ -1,0 +1,12 @@
+{
+  "name": "GameHub Multiplayer",
+  "short_name": "GameHub",
+  "description": "Real-time multiplayer games platform",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0f1419",
+  "theme_color": "#4f8cff",
+  "icons": [
+    { "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
